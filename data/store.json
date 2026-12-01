@@ -32655,6 +32655,123 @@
       "kind": "status",
       "source_id": "hku",
       "title": "Part-time Lecturer (holding the functional title of Consulting Associate)"
+    },
+    {
+      "at": "2026-12-01T16:14:28+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "17abd7b2bb73fece8a11d0dd",
+      "kind": "status",
+      "source_id": "cuhk",
+      "title": "Research Assistant Professor"
+    },
+    {
+      "at": "2026-12-01T16:14:28+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "3028e13008d1f748aa66b51b",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "Term Lecturer (Food and Beverage Service)"
+    },
+    {
+      "at": "2026-12-01T16:14:28+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "314118bfb14f5511f4df5c81",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "Term Officer"
+    },
+    {
+      "at": "2026-12-01T16:14:28+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "31b930b594805bbfafcc8318",
+      "kind": "status",
+      "source_id": "hksyu",
+      "title": "Part-time Lecturer"
+    },
+    {
+      "at": "2026-12-01T16:14:28+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "7d8adb1bdc49fdd854974224",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "Term Lecturer (Tourism and Event Management)"
+    },
+    {
+      "at": "2026-12-01T16:14:28+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "8df3f39f591327707b67bb44",
+      "kind": "status",
+      "source_id": "eduhk",
+      "title": "Research Assistant I"
+    },
+    {
+      "at": "2026-12-01T16:14:28+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "90c7a2899e6b7f2b4235fdbe",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "Term Lecturer (Aviation Services)"
+    },
+    {
+      "at": "2026-12-01T16:14:28+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "bc6793a90a639cad3b870678",
+      "kind": "status",
+      "source_id": "cuhk",
+      "title": "Lecturer (AI Humanities)"
+    },
+    {
+      "at": "2026-12-01T16:14:28+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "c85464eb62576651f044a484",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "Term Lecturer (Leisure and Recreation Management)"
     }
   ],
   "jobs": {
@@ -38392,7 +38509,7 @@
       "url": "https://recruit.hsu.edu.hk/opening/content.php?id=3847"
     },
     "17abd7b2bb73fece8a11d0dd": {
-      "changed_at": "2026-10-16T04:38:43+00:00",
+      "changed_at": "2026-12-01T16:14:28+00:00",
       "content_hash": "5a03c21879df893eb316a89809e232e69c6d332b6f8c69caa4ac306d91bd4e78",
       "deadline": "2026-12-01",
       "deadline_raw": "Closing Date: December 1, 2026 Applications are invited for a Research Assistant Professorship with research experience in skeletal muscle regeneration, aging and disease . Applicants should have:",
@@ -38421,7 +38538,7 @@
       "score": 0,
       "source_id": "cuhk",
       "source_url": "https://cuhk.taleo.net/careersection/cu_career_teach/jobsearch.ftl?lang=en&portal=10115020119",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Research Assistant Professor",
       "unposting_raw": "Dec 1, 2026",
@@ -44681,7 +44798,7 @@
       "url": "https://www.cityu.edu.hk/hro/en/job/current/academic.asp?ref=uac-t04226"
     },
     "3028e13008d1f748aa66b51b": {
-      "changed_at": "2026-11-19T07:33:39+00:00",
+      "changed_at": "2026-12-01T16:14:28+00:00",
       "content_hash": "4bfcc8114b32606f05f435771b967d5c0539f754e01c97cd51bd2ba2f7287212",
       "deadline": "2026-12-01",
       "deadline_raw": "Closing date: 01 Dec 2026",
@@ -44710,7 +44827,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Term Lecturer (Food and Beverage Service)",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40683"
@@ -45068,7 +45185,7 @@
       "url": "https://www.hkapa.edu/job-opportunity/senior-lecturer-ballet"
     },
     "314118bfb14f5511f4df5c81": {
-      "changed_at": "2026-11-25T00:50:52+00:00",
+      "changed_at": "2026-12-01T16:14:28+00:00",
       "content_hash": "105e12a9df72bbff1019f750decb8d16041fe5f7698d0efe56e4664e6a50a131",
       "deadline": "2026-12-01",
       "deadline_raw": "Closing date: 01 Dec 2026",
@@ -45097,7 +45214,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Term Officer",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40710"
@@ -45279,7 +45396,7 @@
       "url": "https://www.sce.hkbu.edu.hk/tc/job-vacancy/prscep0093-25-26/"
     },
     "31b930b594805bbfafcc8318": {
-      "changed_at": "2026-10-05T05:49:16+00:00",
+      "changed_at": "2026-12-01T16:14:28+00:00",
       "content_hash": "64cf9844130876e17a91af11a7892b21837a0bedee9dde4416c16ac790d95634",
       "deadline": "2026-12-01",
       "deadline_raw": "Closing Date: December 1, 2026, or the posts are filled Information about the Department and its programme are located at https://chinese.hksyu.edu/. For queries about the application process, please contact",
@@ -45308,7 +45425,7 @@
       "score": 0,
       "source_id": "hksyu",
       "source_url": "https://www.hksyu.edu/en/snippets/external-vacancy",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Part-time Lecturer",
       "url": "https://www.hksyu.edu/assets/careers/CHI/2026/Oct/chi_ap_pt_2026-10-05.pdf"
@@ -64536,7 +64653,7 @@
       "url": "https://www.sce.hkbu.edu.hk/tc/job-vacancy/prscep0016-26-27/"
     },
     "7d8adb1bdc49fdd854974224": {
-      "changed_at": "2026-11-19T07:33:39+00:00",
+      "changed_at": "2026-12-01T16:14:28+00:00",
       "content_hash": "17003cf78fb2df77a24e178f38b636965df2b31e145527e407067658ca6372bd",
       "deadline": "2026-12-01",
       "deadline_raw": "Closing date: 01 Dec 2026",
@@ -64565,7 +64682,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Term Lecturer (Tourism and Event Management)",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40685"
@@ -69188,7 +69305,7 @@
       "url": "https://hkmu.taleo.net/careersection/ex_non_full_time/jobdetail.ftl?job=2600273&lang=en"
     },
     "8df3f39f591327707b67bb44": {
-      "changed_at": "2026-11-24T09:47:38+00:00",
+      "changed_at": "2026-12-01T16:14:28+00:00",
       "content_hash": "7ad72a728bc36cca366977d855df9146a9c225a823d4b0a53a475772435957c2",
       "deadline": "2026-12-01",
       "deadline_raw": "Closing date: 01 Dec 2026",
@@ -69217,7 +69334,7 @@
       "score": 0,
       "source_id": "eduhk",
       "source_url": "https://www.eduhk.hk/en/current-openings",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Research Assistant I",
       "url": "https://www.eduhk.hk/cms/f/career/35283/RAI_LTTC_2601014.pdf"
@@ -69880,7 +69997,7 @@
       "url": "https://careers.twc.edu.hk/job/Temporary-Assistant-Executive-Officer-1340/1368628566/"
     },
     "90c7a2899e6b7f2b4235fdbe": {
-      "changed_at": "2026-11-24T09:47:38+00:00",
+      "changed_at": "2026-12-01T16:14:28+00:00",
       "content_hash": "ff0586c48921e74ba9fbe000c3b88be5b3676b7ee7959711064130f532c264d3",
       "deadline": "2026-12-01",
       "deadline_raw": "Closing date: 01 Dec 2026",
@@ -69909,7 +70026,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Term Lecturer (Aviation Services)",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40669"
@@ -80783,7 +80900,7 @@
       "url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270044"
     },
     "bc6793a90a639cad3b870678": {
-      "changed_at": "2026-10-16T04:38:43+00:00",
+      "changed_at": "2026-12-01T16:14:28+00:00",
       "content_hash": "e16c0deabbcca1b73353764793cae8416ff64f6757e409346245f5917e310001",
       "deadline": "2026-12-01",
       "deadline_raw": "(Ref . 260001SN) (Closing Date: December 1, 2026) The Faculty of Arts at the Chinese University of Hong Kong invites applications for a lecturer position in AI Humanities. We seek to appoint a candidate who will directly contribute to the MA Programme in AI Humanities that was recently launched. Administered by the Faculty rather than one particular department, this innovative and interdisciplinary taught postgraduate programme draws on the exten",
@@ -80812,7 +80929,7 @@
       "score": 0,
       "source_id": "cuhk",
       "source_url": "https://cuhk.taleo.net/careersection/cu_career_teach/jobsearch.ftl?lang=en&portal=10115020119",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Lecturer (AI Humanities)",
       "unposting_raw": "Dec 1, 2026",
@@ -83563,7 +83680,7 @@
       "url": "https://lingnan.csod.com/ux/ats/careersite/4/home/requisition/3094?c=lingnan&lang=en-US"
     },
     "c85464eb62576651f044a484": {
-      "changed_at": "2026-11-19T07:33:39+00:00",
+      "changed_at": "2026-12-01T16:14:28+00:00",
       "content_hash": "e889ee972a40aee82903ebd78589fbe948573565ab2b0e014db41bfc9a5ae91b",
       "deadline": "2026-12-01",
       "deadline_raw": "Closing date: 01 Dec 2026",
@@ -83592,7 +83709,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Term Lecturer (Leisure and Recreation Management)",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40684"
