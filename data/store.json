@@ -32983,6 +32983,175 @@
       "kind": "new",
       "source_id": "eduhk",
       "title": "Senior Research Assistant / Research Assistant I [Carrying a Functional Title of Senior Officer]"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "0c7493d763088911cd3beb3d",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "Term / Part-time (Daytime) Assistant Lecturer (Physical Education)"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "0f369ac378f5d87080dc6301",
+      "kind": "status",
+      "source_id": "hkmu",
+      "title": "Part-time Technical Assistant (N&HS)"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "122be5bd5b63b6cb1f03cc34",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "兼職維修技工"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "360b6a2186d654d2d7a6b3e7",
+      "kind": "status",
+      "source_id": "eduhk",
+      "title": "Research Assistant II"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "467524d6d24525987b189f0f",
+      "kind": "status",
+      "source_id": "eduhk",
+      "title": "Senior Research Assistant"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "4a2c6e845a0130c646bff22d",
+      "kind": "status",
+      "source_id": "hkmu",
+      "title": "Part-time Research Assistant II (N&HS)"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "631f3eeaa9d9b9cf73703091",
+      "kind": "status",
+      "source_id": "twc",
+      "title": "Assistant Student Affairs Manager (Student Development)"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "6c3767f941aea631be7a8cba",
+      "kind": "status",
+      "source_id": "eduhk",
+      "title": "Research Assistant I"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "72bd36aacd922724e5c8b243",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "Term / Temporary Assistant Lecturer (English and Communication)"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "9cc6b12793691eb25ff77da2",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "Procurement Assistant"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "c5472097f865d5e1f4e428b3",
+      "kind": "status",
+      "source_id": "hkbu",
+      "title": "Senior Executive Officer, Academic Registry"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "dadb33d4309676293cb56286",
+      "kind": "status",
+      "source_id": "hku",
+      "title": "Part-time Technical Officer"
+    },
+    {
+      "at": "2026-12-02T21:42:05+00:00",
+      "changes": {
+        "status": {
+          "after": "closed",
+          "before": "open"
+        }
+      },
+      "job_id": "e00c6faad8760928138a7532",
+      "kind": "status",
+      "source_id": "vtc",
+      "title": "定期 / 臨時 / 日間兼職教導員"
     }
   ],
   "jobs": {
@@ -36013,7 +36182,7 @@
       "url": "https://lingnan.csod.com/ux/ats/careersite/4/home/requisition/3079?c=lingnan&lang=en-US"
     },
     "0c7493d763088911cd3beb3d": {
-      "changed_at": "2026-11-23T07:50:30+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "89935af6feba6ccc4be7cb1f74d24a346a00aeade2ac6064b484537fcd4b0790",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -36042,7 +36211,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Term / Part-time (Daytime) Assistant Lecturer (Physical Education)",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40665"
@@ -36716,7 +36885,7 @@
       "url": "https://jobs.hkuspace.hku.hk/jobs/job_dtls.php?lang=eng&jcode=2026/27-PT-098-JDB"
     },
     "0f369ac378f5d87080dc6301": {
-      "changed_at": "2026-11-18T07:38:09+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "c20e1de040de05274fce9f873a49e810f1b097a931bce98b7c1c6bcb78d191cf",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -36745,7 +36914,7 @@
       "score": 0,
       "source_id": "hkmu",
       "source_url": "https://hkmu.taleo.net/careersection/ex_non_full_time/jobsearch.ftl?lang=en",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Part-time Technical Assistant (N&HS)",
       "url": "https://hkmu.taleo.net/careersection/ex_non_full_time/jobdetail.ftl?job=26002L3&lang=en"
@@ -37155,7 +37324,7 @@
       "url": "https://cuhk.taleo.net/careersection/cu_career_teach/jobdetail.ftl?job=2600014W&lang=en"
     },
     "122be5bd5b63b6cb1f03cc34": {
-      "changed_at": "2026-11-18T07:38:09+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "7967d57d3527c16687c06ccdb9a43cf635fb84c9dd69b853b4852adbb7cc6ff0",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -37184,7 +37353,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "兼職維修技工",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40650"
@@ -46917,7 +47086,7 @@
       "url": "https://hkmu.taleo.net/careersection/ex_non_full_time/jobdetail.ftl?job=260026R&lang=en"
     },
     "360b6a2186d654d2d7a6b3e7": {
-      "changed_at": "2026-11-16T17:08:37+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "160da8b72ca371da8db0996d5578de27886b36115408c9985da4ed30b9dd49f4",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -46946,7 +47115,7 @@
       "score": 0,
       "source_id": "eduhk",
       "source_url": "https://www.eduhk.hk/en/current-openings",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Research Assistant II",
       "url": "https://www.eduhk.hk/cms/f/career/35216/RAII_LML_2600973.pdf"
@@ -51747,7 +51916,7 @@
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40516"
     },
     "467524d6d24525987b189f0f": {
-      "changed_at": "2026-11-26T00:49:54+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "751d3a590cd88a77b476f5a6be2a87ab2c3aaf2676306f5d26324bd4994521ba",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -51776,7 +51945,7 @@
       "score": 0,
       "source_id": "eduhk",
       "source_url": "https://www.eduhk.hk/en/current-openings",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Senior Research Assistant",
       "url": "https://www.eduhk.hk/cms/f/career/35291/SRA_EPL_2601005.pdf"
@@ -52474,7 +52643,7 @@
       "url": "https://hkmu.taleo.net/careersection/ex_non_full_time/jobdetail.ftl?job=260026D&lang=en"
     },
     "4a2c6e845a0130c646bff22d": {
-      "changed_at": "2026-11-18T07:38:09+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "008ee084c34451d2e9968f5d7ecdd6536cfca73872ce9539d323a9a722e90d45",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -52503,7 +52672,7 @@
       "score": 0,
       "source_id": "hkmu",
       "source_url": "https://hkmu.taleo.net/careersection/ex_non_full_time/jobsearch.ftl?lang=en",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Part-time Research Assistant II (N&HS)",
       "url": "https://hkmu.taleo.net/careersection/ex_non_full_time/jobdetail.ftl?job=26002KM&lang=en"
@@ -58830,7 +58999,7 @@
       "url": "https://recruit.hsu.edu.hk/opening/content.php?id=3928"
     },
     "631f3eeaa9d9b9cf73703091": {
-      "changed_at": "2026-11-10T07:26:28+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "7da412f71d3802c98bbda00e96ea40dbe535e89ace4fb9a2e408b261d11e2367",
       "deadline": "2026-12-02",
       "deadline_raw": "To apply, please submit your application via system. The College reserves the right to fill or not to fill the post. Applicants who are not contacted by the College 6 months after the application deadline may consider their applications unsuccessful. For enquiries, please phone or send WhatsApp to 9172-8618. Application Deadline: 2 December 2026 (Wednesday) All information and personal data collected will be used solely for recruitment related pu",
@@ -58859,7 +59028,7 @@
       "score": 0,
       "source_id": "twc",
       "source_url": "https://careers.twc.edu.hk/search/?q=",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Assistant Student Affairs Manager (Student Development)",
       "url": "https://careers.twc.edu.hk/job/Assistant-Student-Affairs-Manager-%28Student-Development%29-1407/1370150266/"
@@ -60800,7 +60969,7 @@
       "url": "https://www.eduhk.hk/cms/f/career/35294/RAII_CHL_2600984.pdf"
     },
     "6c3767f941aea631be7a8cba": {
-      "changed_at": "2026-11-27T00:50:04+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "ccc0e0c0ea04aa6ba0d44e98180efce3c208d98c75d0cc60e7cbe5c319a8598c",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -60829,7 +60998,7 @@
       "score": 0,
       "source_id": "eduhk",
       "source_url": "https://www.eduhk.hk/en/current-openings",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Research Assistant I",
       "url": "https://www.eduhk.hk/cms/f/career/35293/RAI_RCCLLC_2600996.pdf"
@@ -62538,7 +62707,7 @@
       "url": "https://www.sce.hkbu.edu.hk/tc/job-vacancy/prscep0018-26-27/"
     },
     "72bd36aacd922724e5c8b243": {
-      "changed_at": "2026-11-26T00:49:54+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "3c9597335bf076b1250e51631b773cbff4d65336777fa4d966c6f6b830032714",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -62567,7 +62736,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Term / Temporary Assistant Lecturer (English and Communication)",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40716"
@@ -73694,7 +73863,7 @@
       "url": "https://www.hksyu.edu/assets/careers/SOC/2026/Nov/soc_ap_pt_2026-11-05.pdf"
     },
     "9cc6b12793691eb25ff77da2": {
-      "changed_at": "2026-11-19T07:33:39+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "41762a62bbe84fa89ec7f2faa9aaf8f6380bbcc194132c52f77935605fc11d9f",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -73723,7 +73892,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Procurement Assistant",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40691"
@@ -83442,7 +83611,7 @@
       "url": "https://jobs.polyu.edu.hk/job_detail.php?job=260310002"
     },
     "c5472097f865d5e1f4e428b3": {
-      "changed_at": "2026-11-18T07:38:09+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "9447e1f18168da93e159292ca60bd38f8b98679d2ffef428f27fb7fc26e860b1",
       "deadline": "2026-12-02",
       "deadline_raw": "2026-12-02T15:59:00+00:00",
@@ -83471,7 +83640,7 @@
       "score": 0,
       "source_id": "hkbu",
       "source_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/jobs",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Senior Executive Officer, Academic Registry",
       "url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270337"
@@ -88771,7 +88940,7 @@
       "url": "https://hkmu.taleo.net/careersection/ex_non_full_time/jobdetail.ftl?job=26002KE&lang=en"
     },
     "dadb33d4309676293cb56286": {
-      "changed_at": "2026-11-22T07:01:25+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "22a174508971aba377e41fea5478959720f981cbce610bdf1cd775eec1b72a80",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing on: Dec 2 2026",
@@ -88800,7 +88969,7 @@
       "score": 0,
       "source_id": "hku",
       "source_url": "https://jobs.hku.hk/jobs/search?employment_type_uids%5B%5D=a8dfe5e6ea2dd00e085f603d73791c5b&employment_type_uids%5B%5D=cec6687bdfba952002d3eeba8babee99",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "Part-time Technical Officer",
       "url": "https://jobs.hku.hk/jobs/part-time-technical-officer-hong-kong-central-western-85121a8c-897d-4aa2-ae7d-8320f3403239"
@@ -89800,7 +89969,7 @@
       "url": "https://www.hkapa.edu/job-opportunity/executive-development-and--alumni-affairs"
     },
     "e00c6faad8760928138a7532": {
-      "changed_at": "2026-11-26T00:49:54+00:00",
+      "changed_at": "2026-12-02T21:42:05+00:00",
       "content_hash": "67e3443984be0177c74e393f435cf52770d78b7dd67f572676997fc0c2f0b665",
       "deadline": "2026-12-02",
       "deadline_raw": "Closing date: 02 Dec 2026",
@@ -89829,7 +89998,7 @@
       "score": 0,
       "source_id": "vtc",
       "source_url": "https://www.vtc.edu.hk/html/en/career.html",
-      "status": "open",
+      "status": "closed",
       "subjects": [],
       "title": "定期 / 臨時 / 日間兼職教導員",
       "url": "https://www.vtc.edu.hk/html/en/jobDetail.php?id=40578"
