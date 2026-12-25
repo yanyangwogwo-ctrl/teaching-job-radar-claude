@@ -32,7 +32,7 @@
      - `Content-Type`：`application/json`
    - Request body：`{"ref":"main","inputs":{"reason":"schedule"}}`
 4. 儲存後按 **Test run**。回應 **200**（或舊版 API 嘅 **204**）即成功。
-5. 到 GitHub → **Actions** → **Daily vacancy monitor**：一分鐘內應該見到一個 `workflow_dispatch` 執行。網站「通知與排程」頁之後會顯示「外部準時觸發」，遲幾多分鐘都睇得到。
+5. 到 GitHub → **Actions** → **Daily vacancy monitor**：一分鐘內應該見到一個 `workflow_dispatch` 執行。執行頁會顯示係幾時開始；網站頁頂嘅「資料更新」時間亦會跟住更新。
 
 想改時間：cron-job.org 同網站「每日更新時間」（即 GitHub 後備）**一齊改成同一個時間**，延遲數字先準。
 

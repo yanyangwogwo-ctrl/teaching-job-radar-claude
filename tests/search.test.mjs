@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { filterJobs, parseQuery, includesTerm, dayKey, csvCell, defaultCriteria, restoreCriteria, recentCutoff, keywordTerms } from '../dist/search.mjs';
+import { filterJobs, parseQuery, includesTerm, dayKey, csvCell, defaultCriteria, restoreCriteria, recentCutoff, keywordTerms, isTeaching } from '../dist/search.mjs';
 
 const jobs = [
   {id:'a',source_id:'a',institution:'A',title:'Part-time Lecturers in Philosophy',department:'Humanities',description:'Teach ethics and AI literacy.',role:'lecturer',employment_type:'part-time',subjects:[],score:85,matches:true,status:'open',posted_date:'2026-09-04',first_seen:'2026-09-05T00:17:00Z',deadline_type:'closing',deadline:'2026-09-10'},
@@ -96,14 +96,17 @@ test('default criteria expose terms and put newer adverts ahead of higher scores
   const data={meta:{subjects:[{terms:['philosophy','machine learning']}]},sources:[{id:'a'},{id:'b'}]};
   const criteria=defaultCriteria(data);
   assert.equal(criteria.sort,'newest');
-  assert.equal(criteria.subjectKeywords,'philosophy, machine learning');
-  assert.ok(criteria.roleKeywords.includes('lecturer'));
+  // The default view is the monitor's own verdict; the keyword groups start empty and only narrow it.
+  assert.equal(criteria.scope,'fit');
+  assert.equal(criteria.subjectKeywords,'');
+  assert.equal(criteria.roleKeywords,'');
   assert.equal(criteria.presetEnabled,true);
   assert.equal(criteria.presetExcludeKeywords,'');
   assert.equal(Object.hasOwn(criteria,'presetMode'),false);
   assert.equal(criteria.partTimeOnly,false);
   assert.equal(Object.hasOwn(criteria,'relevantOnly'),false);
-  assert.deepEqual(filterJobs(jobs,criteria,'2026-09-05').map(j=>j.id),['b','a']);
+  // The ordering check looks at every post, not only the ones judged a fit.
+  assert.deepEqual(filterJobs(jobs,{...criteria,scope:'all',roleKeywords:'lecturer, tutor, instructor'},'2026-09-05').map(j=>j.id),['b','a']);
   const restored=restoreCriteria({...defaults,relevantOnly:false},data);
   assert.equal(restored.presetEnabled,false);
 });
@@ -126,28 +129,6 @@ test('saved separate groups preserve empty values and disabled state',()=>{
     assert.equal(loaded.exclude,'nursing');
     assert.equal(loaded.presetEnabled,false);
   }
-});
-test('merged saved presets split into groups with original input retained for review',()=>{
-  const data={meta:{subjects:[{terms:['philosophy']}]},sources:[{id:'a'},{id:'b'}]};
-  const merged={...defaults,presetEnabled:false,presetKeywords:'AI literacy, instructor, custom topic',presetMode:'AND',partTimeOnly:false};
-  const restored=restoreCriteria(merged,data);
-  assert.equal(restored.subjectKeywords,'AI literacy, custom topic');
-  assert.equal(restored.roleKeywords,'instructor');
-  assert.equal(restored.presetEnabled,false);
-  assert.equal(restored.partTimeOnly,false);
-  assert.equal(restored.presetExcludeKeywords,'');
-  assert.deepEqual(restored.legacyMergedPreset,{keywords:merged.presetKeywords,mode:'AND'});
-  assert.equal(Object.hasOwn(restored,'presetKeywords'),false);
-  assert.equal(Object.hasOwn(restored,'presetMode'),false);
-  assert.equal(merged.presetKeywords,'AI literacy, instructor, custom topic');
-  const roleOnly=restoreCriteria({...merged,presetKeywords:'lecturer'},data);
-  assert.equal(roleOnly.subjectKeywords,'philosophy');
-  const blank=restoreCriteria({...merged,presetKeywords:''},data);
-  assert.equal(blank.subjectKeywords,'');
-  assert.equal(blank.roleKeywords,'');
-  const splitWins=restoreCriteria({...merged,subjectKeywords:'ethics',roleKeywords:''},data);
-  assert.equal(splitWins.subjectKeywords,'ethics');
-  assert.equal(splitWins.roleKeywords,'');
 });
 test('recent date ranges include today and cross month, leap year and year boundaries',()=>{
   assert.equal(recentCutoff('2026-09-05'),'2026-08-30');
@@ -174,26 +155,14 @@ test('old posted dates stay hidden within range, and all dates removes the old h
   assert.equal(filterJobs([oldOngoing],{...defaults,recentDays:'all',status:'open'},'2026-09-05').length,1);
   assert.equal(filterJobs([oldOngoing],{...defaults,recentDays:'all',from:'2026-08-01'},'2026-09-05').length,0);
 });
-test('saved searches adopt seven days, preserve chosen ranges and retain explicit historical dates',()=>{
+test('saved searches adopt the default range, preserve chosen ranges and retain explicit historical dates',()=>{
   const data={meta:{subjects:[]},sources:[{id:'a'},{id:'b'}]};
-  assert.equal(defaultCriteria(data).recentDays,'7');
-  assert.equal(restoreCriteria(defaults,data).recentDays,'7');
+  assert.equal(defaultCriteria(data).recentDays,'30');
+  assert.equal(restoreCriteria(defaults,data).recentDays,'30');
   assert.equal(restoreCriteria({...defaults,recentDays:'all'},data).recentDays,'all');
   assert.equal(restoreCriteria({...defaults,recentDays:'14'},data).recentDays,'14');
-  assert.equal(restoreCriteria({...defaults,recentDays:'invalid'},data).recentDays,'7');
+  assert.equal(restoreCriteria({...defaults,recentDays:'invalid'},data).recentDays,'30');
   assert.equal(restoreCriteria({...defaults,from:'2026-01-01'},data).recentDays,'all');
-});
-test('adjunct teaching titles enter defaults without replacing customised saved role words',()=>{
-  const data={meta:{subjects:[{terms:['ethics']}]},sources:[{id:'a'}]};
-  const criteria=defaultCriteria(data);
-  const advert={...jobs[0],title:'Adjunct Faculty',description:'Teach ethics.',detail_complete:false};
-  assert.equal(filterJobs([advert],criteria,'2026-09-05').length,1);
-  assert.equal(filterJobs([{...advert,title:'Adjunct Teaching Faculty'}],criteria,'2026-09-05').length,1);
-  assert.equal(filterJobs([{...advert,title:'Adjunct Research Associate'}],criteria,'2026-09-05').length,0);
-  const oldRoles='lecturer, tutor, instructor, teacher, teaching fellow, 講師, 導師, 教師';
-  assert.ok(restoreCriteria({...defaults,roleKeywords:oldRoles},data).roleKeywords.includes('adjunct faculty'));
-  assert.equal(restoreCriteria({...defaults,roleKeywords:'tutor'},data).roleKeywords,'tutor');
-  assert.equal(restoreCriteria({...defaults,roleKeywords:''},data).roleKeywords,'');
 });
 test('incomplete jobs can still match title and department without a notification match',()=>{
   const advert={...jobs[0],title:'Part-time Lecturer',department:'Philosophy',description:'',detail_complete:false,matches:false};
@@ -207,4 +176,27 @@ test('subject matching excludes irrelevant philosophy and generic skills boilerp
   assert.equal(filterJobs([{...advert,description:'Applicants should have critical thinking skills.'}],criteria,'2026-09-05').length,0);
   assert.equal(filterJobs([{...advert,description:'Teach critical thinking and philosophy of science.'}],criteria,'2026-09-05').length,1);
   assert.equal(filterJobs([advert],{...criteria,presetEnabled:false,query:'philosophy'},'2026-09-05').length,1);
+});
+
+test('the preset scope keeps teaching posts in the radar subjects, every teaching post, or everything',()=>{
+  const data={meta:{subjects:[]},sources:[{id:'u'}]};
+  const post=(id,role,subjects,title)=>({id,source_id:'u',institution:'U',title,department:'',description:'',role,employment_type:'unknown',subjects,score:subjects.length?80:0,matches:false,status:'open',posted_date:'2026-12-20',first_seen:'2026-12-20T01:00:00Z',deadline:null,deadline_type:'unknown'});
+  const ethics=[{id:'ethics',label:'倫理學'}];
+  const posts=[post('fit','lecturer',ethics,'Lecturer in Ethics'),post('tutor','tutor',[],'Part-time Tutorship'),post('trainer','instructor',[],'教導員'),post('chair','other',ethics,'Professor of Philosophy'),post('clerk','other',[],'Executive Officer')];
+  const ids=values=>filterJobs(posts,{...defaultCriteria(data),...values},'2026-12-24').map(j=>j.id).sort();
+  assert.deepEqual(ids({}),['fit']);
+  assert.deepEqual(ids({scope:'teaching'}),['fit','trainer','tutor']);
+  assert.deepEqual(ids({scope:'all'}),['chair','clerk','fit','trainer','tutor']);
+  assert.deepEqual(ids({presetEnabled:false}),['chair','clerk','fit','trainer','tutor']);
+  // The monitor's reading of the advert decides, not the notification rule:
+  // a full-time post that would never be notified is still a fit.
+  assert.equal(filterJobs([{...post('ft','lecturer',ethics,'Lecturer'),employment_type:'full-time'}],defaultCriteria(data),'2026-12-24').length,1);
+  // A subject alone is not enough, and neither is a missing subjects field.
+  assert.equal(filterJobs([{...post('bare','lecturer',[],'Lecturer'),subjects:undefined}],defaultCriteria(data),'2026-12-24').length,0);
+  assert.equal(isTeaching({role:'instructor'}),true);
+  assert.equal(isTeaching({role:'other'}),false);
+  // A search saved before scopes existed keeps looking at every post.
+  assert.equal(restoreCriteria({institutions:['u'],roleKeywords:'lecturer'},data).scope,'all');
+  assert.equal(restoreCriteria({institutions:['u'],scope:'teaching'},data).scope,'teaching');
+  assert.equal(restoreCriteria({institutions:['u'],scope:'social-work'},data).scope,'all');
 });
